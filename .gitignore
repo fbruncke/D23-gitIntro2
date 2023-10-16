@@ -25,3 +25,6 @@ replay_pid*
 
 #local ODBC definition
 src/IndividualODBCDefinition.java
+
+#Ignore jar output files
+out/

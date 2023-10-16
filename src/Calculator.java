@@ -11,4 +11,15 @@ public class Calculator {
         return no1+no2;
     }
 
+    /**
+     * Subtract
+     * @param no1
+     * @param subtrahend
+     * @return
+     */
+    public static int SubtractTwoNumbers(int no1, int subtrahend)
+    {
+        return no1-subtrahend;
+    }
+
 }
