@@ -22,4 +22,5 @@ public class Calculator {
         return no1-subtrahend;
     }
 
+    public static int multiplyTwoNumbers(int factor1, int factor2) { return factor1*factor2;}
 }
